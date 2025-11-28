@@ -1,0 +1,223 @@
+/* FULL BACKGROUND IMAGE */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.wrapper {
+  background-image: url("./full-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* WHITE BORDER AROUND ENTIRE LOGIN BOX */
+.outer-border {
+  width: 92%;
+  height: 92%;
+  border: 5px solid white;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+}
+
+/* INNER PANELS */
+.container {
+  display: flex;
+  width: 92%;
+  height: 92%;
+
+  background-color: white;
+  border: 5px solid white;
+  border-radius: 20px;
+}
+
+/* LEFT PANEL */
+.left-panel {
+  width: 50%;
+  padding: 40px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  color: white;
+  background-image: url("./bg.png");
+  background-size: cover;
+  background-position: center;
+
+  border-radius: 20px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.quote-heading {
+  font-family: 'Montserrat';
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 1px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.quote-line {
+  flex-grow: 1;
+  height: 1px;
+  background-color: white;
+  opacity: 0.6;
+}
+
+.left-bottom-text {
+  margin-bottom: 30px;
+}
+
+.main-title {
+  font-size: 48px;
+  font-weight: 300;
+  line-height: 55px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 13px;
+  opacity: 0.9;
+  width: 85%;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+  width: 50%;
+  background: white;
+
+  padding: 50px 60px;
+  display: flex;
+  flex-direction: column;
+
+  align-items: stretch;
+  justify-content: flex-start;
+
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Welcome text */
+.welcome-text {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.welcome-text h1 {
+  font-size: 34px;
+  font-weight: 600;
+  margin: 0 0 10px 0;
+}
+
+.welcome-text p {
+  font-size: 15px;
+  color: #555;
+  margin: 0;
+}
+
+/* FORM */
+.form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.form label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+.form input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #dfdfdf;
+  margin-bottom: 20px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Remember + Forgot */
+.remember-me {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.remember {
+  display: flex;
+  font-size: 14px;
+}
+
+.remember input {
+  margin-right: 6px;
+}
+
+.forgot {
+  font-size: 14px;
+  color: #0a0a0a;
+  text-decoration: none;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+/* BUTTONS */
+.signin-btn,
+.google-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 12px;
+  display: block;
+  box-sizing: border-box;
+}
+
+.signin-btn {
+  background: black;
+  color: white;
+  border: none;
+  font-weight: 500;
+}
+
+.google-btn {
+  background: white;
+  border: 1px solid #dcdcdc;
+}
+
+/* SIGN UP TEXT */
+.signup-text {
+  font-size: 14px;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.signup-text a {
+  color: black;
+  font-weight: 500;
+  text-decoration: none;
+}
+
